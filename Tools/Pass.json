@@ -1,0 +1,233 @@
+{
+ "02 进城高桥 · 连续十五孔": [
+  24
+ ],
+ "03 谷地 · 草甸与河床": [
+  86624
+ ],
+ "04 旅人石路 · 浅溪与单孔小桥": [
+  170194
+ ],
+ "05 旅人 · 马、骑士与步行动画": [
+  19019
+ ],
+ "06A 独立钟楼": [
+  19822
+ ],
+ "06B 独立细尖塔": [
+  4863
+ ],
+ "07 坡村 · 田埂与巷道": [
+  7740
+ ],
+ "09 田块 · 矮墙与坡道": [
+  22370
+ ],
+ "10 远近山脊": [
+  81519
+ ],
+ "Castle/00_Rounded_Terrace": [
+  89296,
+  73169
+ ],
+ "Castle/01Left_Gate_Flanking_Volume": [
+  15014,
+  4860
+ ],
+ "Castle/01Right_Gate_Flanking_Volume": [
+  15012,
+  4851
+ ],
+ "Castle/01_Gateway_Open_Passage": [
+  65790,
+  52535
+ ],
+ "Castle/02_Transverse_Main_Hall": [
+  327614,
+  152791
+ ],
+ "Castle/03_Left_Main_Tower": [
+  109936,
+  52938
+ ],
+ "Castle/04_Right_Main_Tower": [
+  164706,
+  62367
+ ],
+ "Castle/05_Left_Complex": [
+  86156,
+  31898
+ ],
+ "Castle/06_Right_Stepped_Wings": [
+  177356,
+  63463
+ ],
+ "Castle/07_CST00_Central_Assembly_Face": [
+  33084,
+  11714
+ ],
+ "Castle/08_Left_Short_Covered_Gallery": [
+  17372,
+  10740
+ ],
+ "Castle/09_Right_Continuous_Curved_Gallery": [
+  31762,
+  21289
+ ],
+ "Trees/Cell -1 -1": [
+  14630
+ ],
+ "Trees/Cell -1 -2": [
+  29173
+ ],
+ "Trees/Cell -1 0": [
+  21106
+ ],
+ "Trees/Cell -1 1": [
+  17524
+ ],
+ "Trees/Cell -2 0": [
+  50866
+ ],
+ "Trees/Cell -2 1": [
+  15231
+ ],
+ "Trees/Cell -3 0": [
+  6806
+ ],
+ "Trees/Cell 0 -2": [
+  11993
+ ],
+ "Trees/Cell 0 -3": [
+  7737
+ ],
+ "Trees/Cell 1 -2": [
+  36580
+ ],
+ "Trees/Cell 1 -3": [
+  9099
+ ],
+ "Trees/Cell 1 1": [
+  14213
+ ],
+ "Trees/Cell 2 0": [
+  20001
+ ],
+ "Trees/Cell 2 1": [
+  14286
+ ],
+ "Viaduct/Bay 01": [
+  38708,
+  6903
+ ],
+ "Viaduct/Bay 02": [
+  49222,
+  7353
+ ],
+ "Viaduct/Bay 03": [
+  49222,
+  7197
+ ],
+ "Viaduct/Bay 04": [
+  49222,
+  7237
+ ],
+ "Viaduct/Bay 05": [
+  49222,
+  7262
+ ],
+ "Viaduct/Bay 06": [
+  49222,
+  7436
+ ],
+ "Viaduct/Bay 07": [
+  49222,
+  7400
+ ],
+ "Viaduct/Bay 08": [
+  49222,
+  7322
+ ],
+ "Viaduct/Bay 09": [
+  49222,
+  7445
+ ],
+ "Viaduct/Bay 10": [
+  49222,
+  7359
+ ],
+ "Viaduct/Bay 11": [
+  49222,
+  7551
+ ],
+ "Viaduct/Bay 12": [
+  49222,
+  7406
+ ],
+ "Viaduct/Bay 13": [
+  49222,
+  7219
+ ],
+ "Viaduct/Bay 14": [
+  49222,
+  7094
+ ],
+ "Viaduct/Bay 15": [
+  40820,
+  6961
+ ],
+ "Village/Cell -1 -1": [
+  81108
+ ],
+ "Village/Cell -1 0": [
+  23605
+ ],
+ "Village/Cell 0 -1": [
+  135048
+ ],
+ "Village/Cell 0 0": [
+  42232
+ ],
+ "Village/Cell 1 -1": [
+  133601
+ ],
+ "Village/Cell 1 -2": [
+  15350
+ ],
+ "Village/Cell 1 0": [
+  110902
+ ],
+ "Village/Cell 2 -1": [
+  40642
+ ],
+ "Village/Cell 2 0": [
+  70436
+ ],
+ "Woods/B 低枝": [
+  3303
+ ],
+ "Woods/B 道旁": [
+  1361
+ ],
+ "Woods/旅人路旁": [
+  940
+ ],
+ "Woods/林缘与坡": [
+  30494
+ ],
+ "Woods/树种 5": [
+  209
+ ],
+ "Woods/树种 6": [
+  236
+ ],
+ "Woods/溪岸与道": [
+  5400
+ ],
+ "Woods/溪岸榛丛": [
+  796
+ ],
+ "Woods/田埂低丛": [
+  453
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "Pip": {
+    "bones": 19,
+    "vertices": 16642,
+    "triangles": 27300,
+    "actions": {
+      "Idle": 72,
+      "Walk": 26,
+      "Run": 14,
+      "Jump": 24,
+      "Land": 6,
+      "Dash": 9,
+      "Wave": 43,
+      "Tumble": 26
+    }
+  },
+  "Tock": {
+    "bones": 6,
+    "vertices": 10218,
+    "triangles": 20032,
+    "actions": {
+      "Idle": 72,
+      "Alert": 26
+    }
+  },
+  "Gear": {
+    "bones": 0,
+    "vertices": 6309,
+    "triangles": 4292,
+    "actions": {}
+  },
+  "Crown": {
+    "bones": 0,
+    "vertices": 1228,
+    "triangles": 2280,
+    "actions": {}
+  },
+  "Star": {
+    "bones": 0,
+    "vertices": 2697,
+    "triangles": 2728,
+    "actions": {}
+  },
+  "Pennon": {
+    "bones": 0,
+    "vertices": 724,
+    "triangles": 520,
+    "actions": {}
+  },
+  "Tile": {
+    "bones": 0,
+    "vertices": 1344,
+    "triangles": 676,
+    "actions": {}
+  },
+  "Quay": {
+    "bones": 0,
+    "vertices": 480,
+    "triangles": 236,
+    "actions": {}
+  },
+  "Gate": {
+    "bones": 0,
+    "vertices": 1878,
+    "triangles": 2424,
+    "actions": {}
+  },
+  "Bell": {
+    "bones": 0,
+    "vertices": 408,
+    "triangles": 784,
+    "actions": {}
+  }
+}

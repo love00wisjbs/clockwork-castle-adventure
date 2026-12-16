@@ -1,0 +1,417 @@
+{
+  "source": "出拱见塔-V2第二镜头材质.blend",
+  "sha256": "1500000cc8abef4d4805f9977e4a9e1ec575fc753decd10538b7e80e078a3c46",
+  "frame": 140,
+  "inputs": {
+    "Castle/00_Rounded_Terrace": 12,
+    "Castle/02_Transverse_Main_Hall": 138,
+    "Castle/05_Left_Complex": 144,
+    "Castle/06_Right_Stepped_Wings": 208,
+    "Castle/07_CST00_Central_Assembly_Face": 35,
+    "Castle/01_Gateway_Open_Passage": 71,
+    "Castle/01Left_Gate_Flanking_Volume": 24,
+    "Castle/01Right_Gate_Flanking_Volume": 24,
+    "Castle/03_Left_Main_Tower": 68,
+    "Castle/04_Right_Main_Tower": 78,
+    "Castle/08_Left_Short_Covered_Gallery": 11,
+    "Castle/09_Right_Continuous_Curved_Gallery": 13,
+    "03 谷地 · 草甸与河床": 1,
+    "10 远近山脊": 5,
+    "02 进城高桥 · 连续十五孔": 254,
+    "04 旅人石路 · 浅溪与单孔小桥": 120,
+    "06A 独立钟楼": 4,
+    "06B 独立细尖塔": 4,
+    "07 坡村 · 田埂与巷道": 707,
+    "05 旅人 · 马、骑士与步行动画": 11,
+    "08 植被 · 针叶、溪畔阔叶与近草": 470,
+    "09 田块 · 矮墙与坡道": 3
+  },
+  "meshes": {
+    "02 进城高桥 · 连续十五孔": {
+      "sourceTri": 24,
+      "gameTri": [
+        24
+      ],
+      "copies": 1
+    },
+    "03 谷地 · 草甸与河床": {
+      "sourceTri": 156408,
+      "gameTri": [
+        156408
+      ],
+      "copies": 1
+    },
+    "04 旅人石路 · 浅溪与单孔小桥": {
+      "sourceTri": 170194,
+      "gameTri": [
+        170194
+      ],
+      "copies": 1
+    },
+    "05 旅人 · 马、骑士与步行动画": {
+      "sourceTri": 19019,
+      "gameTri": [
+        19019
+      ],
+      "copies": 1
+    },
+    "06A 独立钟楼": {
+      "sourceTri": 19822,
+      "gameTri": [
+        19822
+      ],
+      "copies": 1
+    },
+    "06B 独立细尖塔": {
+      "sourceTri": 4863,
+      "gameTri": [
+        4863
+      ],
+      "copies": 1
+    },
+    "07 坡村 · 田埂与巷道": {
+      "sourceTri": 7740,
+      "gameTri": [
+        7740
+      ],
+      "copies": 1
+    },
+    "09 田块 · 矮墙与坡道": {
+      "sourceTri": 22370,
+      "gameTri": [
+        22370
+      ],
+      "copies": 1
+    },
+    "10 远近山脊": {
+      "sourceTri": 244004,
+      "gameTri": [
+        244004
+      ],
+      "copies": 1
+    },
+    "Castle/00_Rounded_Terrace": {
+      "sourceTri": 89296,
+      "gameTri": [
+        89296
+      ],
+      "copies": 1
+    },
+    "Castle/01Left_Gate_Flanking_Volume": {
+      "sourceTri": 15014,
+      "gameTri": [
+        15014
+      ],
+      "copies": 1
+    },
+    "Castle/01Right_Gate_Flanking_Volume": {
+      "sourceTri": 15012,
+      "gameTri": [
+        15012
+      ],
+      "copies": 1
+    },
+    "Castle/01_Gateway_Open_Passage": {
+      "sourceTri": 65790,
+      "gameTri": [
+        65790
+      ],
+      "copies": 1
+    },
+    "Castle/02_Transverse_Main_Hall": {
+      "sourceTri": 327614,
+      "gameTri": [
+        327614
+      ],
+      "copies": 1
+    },
+    "Castle/03_Left_Main_Tower": {
+      "sourceTri": 109936,
+      "gameTri": [
+        109936
+      ],
+      "copies": 1
+    },
+    "Castle/04_Right_Main_Tower": {
+      "sourceTri": 164706,
+      "gameTri": [
+        164706
+      ],
+      "copies": 1
+    },
+    "Castle/05_Left_Complex": {
+      "sourceTri": 86156,
+      "gameTri": [
+        86156
+      ],
+      "copies": 1
+    },
+    "Castle/06_Right_Stepped_Wings": {
+      "sourceTri": 177356,
+      "gameTri": [
+        177356
+      ],
+      "copies": 1
+    },
+    "Castle/07_CST00_Central_Assembly_Face": {
+      "sourceTri": 33084,
+      "gameTri": [
+        33084
+      ],
+      "copies": 1
+    },
+    "Castle/08_Left_Short_Covered_Gallery": {
+      "sourceTri": 17372,
+      "gameTri": [
+        17372
+      ],
+      "copies": 1
+    },
+    "Castle/09_Right_Continuous_Curved_Gallery": {
+      "sourceTri": 31762,
+      "gameTri": [
+        31762
+      ],
+      "copies": 1
+    },
+    "Trees/针叶树 A": {
+      "sourceTri": 311756,
+      "gameTri": [
+        14515,
+        1335
+      ],
+      "copies": 44
+    },
+    "Trees/针叶树 B": {
+      "sourceTri": 350158,
+      "gameTri": [
+        50300,
+        4167
+      ],
+      "copies": 40
+    },
+    "Trees/针叶树 C": {
+      "sourceTri": 243638,
+      "gameTri": [
+        23733,
+        2154
+      ],
+      "copies": 35
+    },
+    "Viaduct/Bay 01": {
+      "sourceTri": 38708,
+      "gameTri": [
+        38708,
+        16510
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 02": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18481
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 03": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18266
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 04": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18389
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 05": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18541
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 06": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18254
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 07": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18439
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 08": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18460
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 09": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18154
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 10": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18367
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 11": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18496
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 12": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18177
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 13": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18316
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 14": {
+      "sourceTri": 49222,
+      "gameTri": [
+        49222,
+        18333
+      ],
+      "copies": 1
+    },
+    "Viaduct/Bay 15": {
+      "sourceTri": 40820,
+      "gameTri": [
+        40820,
+        17546
+      ],
+      "copies": 1
+    },
+    "Village/山坡屋 A": {
+      "sourceTri": 67448,
+      "gameTri": [
+        67448,
+        12589
+      ],
+      "copies": 19
+    },
+    "Village/山坡屋 B": {
+      "sourceTri": 66634,
+      "gameTri": [
+        66634,
+        11623
+      ],
+      "copies": 27
+    },
+    "Village/山坡屋 C": {
+      "sourceTri": 93175,
+      "gameTri": [
+        93175,
+        13646
+      ],
+      "copies": 28
+    },
+    "Village/山坡屋 D": {
+      "sourceTri": 38417,
+      "gameTri": [
+        38417,
+        5198
+      ],
+      "copies": 27
+    },
+    "Woods/B 低枝": {
+      "sourceTri": 95760,
+      "gameTri": [
+        14453
+      ],
+      "copies": 1
+    },
+    "Woods/B 道旁": {
+      "sourceTri": 39780,
+      "gameTri": [
+        39780
+      ],
+      "copies": 1
+    },
+    "Woods/旅人路旁": {
+      "sourceTri": 19640,
+      "gameTri": [
+        19640
+      ],
+      "copies": 1
+    },
+    "Woods/林缘与坡": {
+      "sourceTri": 392800,
+      "gameTri": [
+        135783
+      ],
+      "copies": 1
+    },
+    "Woods/树种 5": {
+      "sourceTri": 9820,
+      "gameTri": [
+        9820
+      ],
+      "copies": 1
+    },
+    "Woods/树种 6": {
+      "sourceTri": 9820,
+      "gameTri": [
+        9820
+      ],
+      "copies": 1
+    },
+    "Woods/溪岸与道": {
+      "sourceTri": 117732,
+      "gameTri": [
+        33310
+      ],
+      "copies": 1
+    },
+    "Woods/溪岸榛丛": {
+      "sourceTri": 265140,
+      "gameTri": [
+        7134
+      ],
+      "copies": 1
+    },
+    "Woods/田埂低丛": {
+      "sourceTri": 255320,
+      "gameTri": [
+        5381
+      ],
+      "copies": 1
+    }
+  }
+}

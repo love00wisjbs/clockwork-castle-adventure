@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.aerie binary
+*.bytes binary
+*.wav binary
+*.png binary
+*.jpg binary
+*.asset -text
+*.unity -text
+*.prefab -text
+*.mat -text
+代码展示.html -diff

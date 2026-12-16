@@ -1,0 +1,32 @@
+{
+  "MoonCloak": {
+    "bones": 0,
+    "vertices": 3485,
+    "triangles": 5992,
+    "actions": {}
+  },
+  "SpringL": {
+    "bones": 0,
+    "vertices": 2646,
+    "triangles": 4152,
+    "actions": {}
+  },
+  "SpringR": {
+    "bones": 0,
+    "vertices": 2636,
+    "triangles": 4152,
+    "actions": {}
+  },
+  "WingL": {
+    "bones": 0,
+    "vertices": 1734,
+    "triangles": 3296,
+    "actions": {}
+  },
+  "WingR": {
+    "bones": 0,
+    "vertices": 1734,
+    "triangles": 3296,
+    "actions": {}
+  }
+}
