@@ -4,6 +4,10 @@
 
 钟声一响，猫头鹰就要回头。你可以停在桥上等它转身，也可以披上斗篷，趁这三秒冲过下一道围栏。带着兔子飞行员穿过高桥、跳上飞轮、逃离坍塌的棋盘，最后戴着王冠跑出城堡。
 
+**[下载 Windows 游戏](https://github.com/love00wisjbs/clockwork-castle-adventure/releases/download/v0.7.1/Clockwork-Castle-Windows-x64-v0.7.1.zip)** · [下载 Unity 工程与完整 Blender 模型](https://github.com/love00wisjbs/clockwork-castle-adventure/releases/download/v0.7.1/Clockwork-Castle-Unity-v0.7.1.zip) · [发布说明与校验值](https://github.com/love00wisjbs/clockwork-castle-adventure/releases/tag/v0.7.1)
+
+解压 Windows 游戏包，打开 `Game/发条城大冒险.exe`。标题页按 **V** 看三关演示，按 **Esc** 退出演示，再选「开始游戏」或「继续游戏」。
+
 [运行工程](#运行工程) · [操作](#操作) · [代码导览](#代码导览) · [玩法与制作指南](GUIDE.md) · [版本与测试](#版本与测试)
 
 ![发条城大冒险主菜单，兔子飞行员和发条猫头鹰站在城堡前](docs/images/title.jpg)
